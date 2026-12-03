@@ -1,9 +1,10 @@
 # Web Application & API Penetration Test
 
-**Digital Egypt Pioneers Initiative (DEPI) — Graduation Project**
+**Digital Egypt Pioneers Initiative (DEPI) - Graduation Project**
 
-- **Track:** Vulnerability Analyst / Penetration Tester
-- **Project 2:** Web Application & API Penetration Test
+Track: Vulnerability Analyst / Penetration Tester
+
+Project 2: Web Application & API Penetration Test
 
 ---
 
@@ -19,9 +20,7 @@ A 4-week penetration testing project against an intentionally vulnerable, legall
 
 ## Infographic
 
-
-
-One-slide summary of the whole project: scope and methodology, test coverage, the 16 confirmed findings by severity, the target architecture and the fixes.
+![Project infographic](assets/infographic.png)
 
 ---
 
@@ -34,8 +33,6 @@ One-slide summary of the whole project: scope and methodology, test coverage, th
 | 3 | Omar Elbakry Yehia Elbakry | Auth, Session & Access Control | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia) |
 | 4 | Mazen Nabil Mohammed Alrasi | API Testing & Retest | [mazenalrasi1](https://github.com/mazenalrasi1) |
 
-**Supervisor:** Eng/ Omar Elmasry · **Group:** GHR5_ISS3_S1 — Vuln/Pen Test
-
 ---
 
 ## Project Plan
@@ -43,20 +40,9 @@ One-slide summary of the whole project: scope and methodology, test coverage, th
 | Week | Focus | Main Deliverables |
 | --- | --- | --- |
 | 1 | Web Fundamentals & Burp Setup | Application map, Burp project file, request/response inventory, auth/session flow diagram, test plan |
-| 2 | Input-Based Vulnerabilities | PoC per vulnerability, payload list, screenshots and evidence, CVSS scores, remediation notes |
+| 2 | Input-Based Vulnerabilities | PoC per vulnerability, payload list, screenshots/evidence, CVSS scores, remediation notes |
 | 3 | Auth, Session, Access Control & API | API test collection, API findings report, IDOR/BOLA PoCs, auth/session findings, impact statements |
-| 4 | Chaining, Reporting & Retest | Final Web/API pentest report, attack chain diagram, retest checklist, remediation plan, demo video and screenshots |
-
----
-
-## Results at a glance
-
-**16 confirmed findings · CVSS v3.1**
-
-- **3 Critical:** SQLi authentication bypass, UNION-based SQLi, unsigned JWT
-- **4 High:** stored XSS, FTP access via null byte, insecure password reset, broken rate limit
-- **6 Medium:** reflected XSS, CSRF, IDOR, broken business logic, hidden routes disclosure, credential disclosure
-- **3 Low:** unrestricted file upload, race condition, CAPTCHA bypass
+| 4 | Chaining, Reporting & Retest | Final Web/API pentest report, attack chain diagram, retest checklist, remediation plan, demo video/screenshots |
 
 ---
 
@@ -78,7 +64,7 @@ Each week folder contains one sub-folder per deliverable.
 
 - Burp Suite (Proxy, Repeater, Intruder, Site map)
 - Postman or similar for API testing
-- OWASP Juice Shop
+- OWASP Juice Shop / DVWA / PortSwigger labs
 - CVSS calculator for severity scoring
 
 ---
@@ -98,7 +84,15 @@ Each week folder contains one sub-folder per deliverable.
 
 ---
 
+## Status
+
+- [ ] Week 1
+- [ ] Week 2
+- [ ] Week 3
+- [ ] Week 4
 
 ---
 
 ## Disclaimer
+
+This project is for educational purposes only as part of the Digital Egypt Pioneers program. Testing is limited to authorized, intentionally vulnerable targets.
