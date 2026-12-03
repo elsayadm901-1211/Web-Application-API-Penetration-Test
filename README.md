@@ -19,7 +19,7 @@ A 4-week penetration testing project against an intentionally vulnerable, legall
 
 ## Infographic
 
-![Project infographic](assets/infographic.png)
+
 
 One-slide summary of the whole project: scope and methodology, test coverage, the 16 confirmed findings by severity, the target architecture and the fixes.
 
