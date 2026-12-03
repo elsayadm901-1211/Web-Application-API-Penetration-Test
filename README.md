@@ -2,97 +2,58 @@
 
 **Digital Egypt Pioneers Initiative (DEPI) - Graduation Project**
 
-Track: Vulnerability Analyst / Penetration Tester
+**Track:** Vulnerability Analyst / Penetration Tester  
+**Supervised by:** Eng/ Omar Elmasry  
+**Group:** GHR5_ISS3_S1 – Vuln/Pen Test  
+**Project:** Web Application & API Penetration Test (OWASP Juice Shop)
 
-Project 2: Web Application & API Penetration Test
+---
+
+## Project Infographic
+
+![Project Infographic](./assets/infographic.png)
 
 ---
 
 ## Overview
 
-A 4-week penetration testing project against an intentionally vulnerable, legally authorized target. The work covers web fundamentals and Burp Suite setup, input-based vulnerabilities, authentication/session/access control and API testing, and finally attack chaining, reporting and retesting.
+A black-box web application and API penetration testing engagement conducted against OWASP Juice Shop, an intentionally vulnerable, legally authorized web application. The assessment covers application mapping and test planning, input-based vulnerabilities, authentication/session/access control and API testing, and comprehensive security reporting with actionable remediation.
 
-**Target application:** OWASP Juice Shop (local deployment).
+**Target Application:** OWASP Juice Shop (`https://preview.owasp-juice.shop` / Local deployment)
 
-> All testing is done only on intentionally vulnerable labs and applications we are authorized to test. No real-world systems are targeted.
-
----
-
-## Infographic
-
-![Project infographic](assets/infographic.png)
+> All testing is conducted exclusively on an intentionally vulnerable application in a controlled environment for educational and training purposes. No real-world systems are targeted.
 
 ---
 
 ## Team
 
-| # | Name | Role / Focus | GitHub |
-| --- | --- | --- | --- |
-| 1 | Muhammad Saleh Fetouh Elsayad | Team Lead / Reporting | [elsayadm901-1211](https://github.com/elsayadm901-1211) |
-| 2 | Abdallah Mohammed Elsayed Elkorashy | Input-Based Vulnerabilities | [abdallahelkorashy](https://github.com/abdallahelkorashy) |
-| 3 | Omar Elbakry Yehia Elbakry | Auth, Session & Access Control | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia) |
-| 4 | Mazen Nabil Mohammed Alrasi | API Testing & Retest | [mazenalrasi1](https://github.com/mazenalrasi1) |
+| #   | Name                                | Role / Focus                   | GitHub                                                      |
+| --- | ----------------------------------- | ------------------------------ | ----------------------------------------------------------- |
+| 1   | Muhammad Saleh Fetouh Elsayad       | Team Lead / Reporting          | [elsayadm901-1211](https://github.com/elsayadm901-1211)     |
+| 2   | Abdallah Mohammed Elsayed Elkorashy | Input-Based Vulnerabilities    | [abdallahelkorashy](https://github.com/abdallahelkorashy)   |
+| 3   | Omar Elbakry Yahia Elbakry          | Auth, Session & Access Control | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia) |
+| 4   | Mazen Nabil Mohammed Alrasi         | API Testing & Retest           | [mazenalrasi1](https://github.com/mazenalrasi1)             |
 
 ---
 
-## Project Plan
+## Assessment Sections & Deliverables
 
-| Week | Focus | Main Deliverables |
-| --- | --- | --- |
-| 1 | Web Fundamentals & Burp Setup | Application map, Burp project file, request/response inventory, auth/session flow diagram, test plan |
-| 2 | Input-Based Vulnerabilities | PoC per vulnerability, payload list, screenshots/evidence, CVSS scores, remediation notes |
-| 3 | Auth, Session, Access Control & API | API test collection, API findings report, IDOR/BOLA PoCs, auth/session findings, impact statements |
-| 4 | Chaining, Reporting & Retest | Final Web/API pentest report, attack chain diagram, retest checklist, remediation plan, demo video/screenshots |
+| Section | Focus                               | Main Deliverables                                                                                                      |
+| ------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| 1       | Introduction & Executive Overview   | Scope, OWASP Top 10 methodology, CVSS v3.1 severity classification, and summary of 16 findings (3 Critical, 4 High, 6 Medium, 3 Low) |
+| 2       | Application Mapping & Test Planning | SPA architecture map, request/response analysis, JWT session flow, and 6-module verification test plan                 |
+| 3       | Input-Based Vulnerabilities         | PoCs, payloads, HTTP evidence, impact, and remediation for 8 input flaws (SQLi, Reflected/Stored XSS, CSRF, File Upload, Null Byte FTP, Race Condition) |
+| 4       | Auth, Session, Access Control & API | PoCs, HTTP evidence, impact, and remediation for 8 auth/API flaws (Unsigned JWT, IDOR, `main.js` Secrets, OSINT, Rate Limit, Business Logic, Password Reset, CAPTCHA Bypass) |
 
 ---
 
 ## Repository Structure
 
-```
+```text
 web-api-pentest-project/
-├── week1-fundamentals-burp-setup/
-├── week2-input-based-vulnerabilities/
-├── week3-auth-session-access-control-api/
-└── week4-chaining-reporting-retest/
-```
-
-Each week folder contains one sub-folder per deliverable.
-
----
-
-## Tools
-
-- Burp Suite (Proxy, Repeater, Intruder, Site map)
-- Postman or similar for API testing
-- OWASP Juice Shop / DVWA / PortSwigger labs
-- CVSS calculator for severity scoring
-
----
-
-## Workflow & Contribution Rules
-
-1. Never push directly to `main`. Work on your own branch and open a Pull Request.
-2. Branch naming: `week<N>/<your-name>/<short-task>` (example: `week2/ahmed/sqli-poc`).
-3. Commit messages: short and clear, starting with a verb (example: `Add XSS PoC and screenshots`).
-4. At least one teammate reviews each Pull Request before merging.
-5. Each finding should include: title, affected endpoint, steps to reproduce, evidence, CVSS score, impact, and remediation.
-
-### Security hygiene
-
-- Do not commit real credentials, tokens, or cookies. Sanitize Burp project files and screenshots before uploading.
-- Large files (Burp projects, videos) should be reviewed before pushing or shared through a drive link instead.
-
----
-
-## Status
-
-- [ ] Week 1
-- [ ] Week 2
-- [ ] Week 3
-- [ ] Week 4
-
----
-
-## Disclaimer
-
-This project is for educational purposes only as part of the Digital Egypt Pioneers program. Testing is limited to authorized, intentionally vulnerable targets.
+├── assets/
+│   └── infographic.png
+├── 1-introduction/
+├── 2-application-mapping-and-test-plan/
+├── 3-input-based-vulnerabilities/
+└── 4-auth-session-access-control-api/
