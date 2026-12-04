@@ -30,9 +30,9 @@ A black-box web application and API penetration testing engagement conducted aga
 | #   | Name                                | Role / Focus                   | GitHub                                                      |
 | --- | ----------------------------------- | ------------------------------ | ----------------------------------------------------------- |
 | 1   | Muhammad Saleh Fetouh Elsayad       | Team Lead / Reporting          | [elsayadm901-1211](https://github.com/elsayadm901-1211)     |
-| 2   | Abdallah Mohammed Elsayed Elkorashy | Input-Based Vulnerabilities    | [abdallahelkorashy](https://github.com/abdallahelkorashy)   |
-| 3   | Omar Elbakry Yahia Elbakry          | Auth, Session & Access Control | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia) |
-| 4   | Mazen Nabil Mohammed Alrasi         | API Testing & Retest           | [mazenalrasi1](https://github.com/mazenalrasi1)             |
+| 2   | Abdallah Muhammad Elsayed Elkorashy | Input-Based Vulnerabilities    | [abdallahelkorashy](https://github.com/abdallahelkorashy)   |
+| 3   | Omar Elbakry Yehia Elbakry          | Auth, Session & Access Control | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia) |
+| 4   | Mazen Nabil Muhammad Alrasi         | API Testing & Retest           | [mazenalrasi1](https://github.com/mazenalrasi1)             |
 
 ---
 
