@@ -11,7 +11,7 @@
 
 ## Project Infographic
 
-![Project Infographic](./Assets/Infographic.png)
+![Project Infographic](./Assets/Infographic.jpeg)
 
 ---
 
